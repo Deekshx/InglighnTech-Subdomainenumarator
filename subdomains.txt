@@ -1,0 +1,9 @@
+www
+mail
+ftp
+dev
+admin
+api
+test
+blog
+vpn

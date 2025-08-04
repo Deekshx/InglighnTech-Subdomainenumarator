@@ -1,0 +1,6 @@
+[+] Found: www.google.com -> 216.58.200.164
+[+] Found: mail.google.com -> 142.250.194.37
+[+] Found: admin.google.com -> 142.250.193.46
+[+] Found: api.google.com -> 142.251.222.132
+[+] Found: blog.google.com -> 142.251.221.105
+[+] Found: vpn.google.com -> 64.9.224.70
